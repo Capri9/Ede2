@@ -1,0 +1,18 @@
+[2025-10-05 13:46:36] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: admin (ADMIN)
+[2025-10-05 13:47:49] INFO  EDESUR___PROYECTO.Services.UsuarioService - Usuario creado: 4 OTRO-Cedu
+[2025-10-05 13:54:28] ERROR EDESUR___PROYECTO.UI.ConsoleUI - Registrar pago
+System.Data.SqlClient.SqlException (0x80131904): Factura inexistente o anulada.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at EDESUR___PROYECTO.Data.PagoRepository.Registrar(Int64 facturaId, Decimal monto, String medio, String referencia, String observacion) in C:\Users\Hansel\OneDrive - INTEC\Escritorio\Office 365\Desarrollo De software III\EDESUR - PROYECTO\EDESUR - PROYECTO\EDESUR - PROYECTO (2)\EDESUR - PROYECTO\Data\PagoRepository.cs:line 36
+   at EDESUR___PROYECTO.Services.PagoService.Registrar(Int64 facturaId, Decimal monto, String medio, String referencia, String observacion) in C:\Users\Hansel\OneDrive - INTEC\Escritorio\Office 365\Desarrollo De software III\EDESUR - PROYECTO\EDESUR - PROYECTO\EDESUR - PROYECTO (2)\EDESUR - PROYECTO\Services\PagoService.cs:line 22
+   at EDESUR___PROYECTO.UI.ConsoleUI.MenuPagos(Int32 usuarioIdSesion) in C:\Users\Hansel\OneDrive - INTEC\Escritorio\Office 365\Desarrollo De software III\EDESUR - PROYECTO\EDESUR - PROYECTO\EDESUR - PROYECTO (2)\EDESUR - PROYECTO\UI\ConsoleUI.cs:line 399
+ClientConnectionId:fb13bd61-6741-4887-bc47-3486c25b0539
+Error Number:52020,State:1,Class:16

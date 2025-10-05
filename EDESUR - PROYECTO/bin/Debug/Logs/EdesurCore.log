@@ -1,0 +1,35 @@
+[2025-09-16 15:47:52] INFO  EDESUR___PROYECTO.Program - Aplicación iniciada.
+[2025-09-16 15:47:52] DEBUG EDESUR___PROYECTO.Program - Cadena de conexión cargada.
+[2025-09-16 15:47:53] INFO  EDESUR___PROYECTO.Program - Conexión a base de datos OK.
+[2025-09-16 15:47:53] WARN  EDESUR___PROYECTO.Program - No hay usuarios en la tabla tblUsuarios.
+[2025-09-16 15:47:53] INFO  EDESUR___PROYECTO.Program - Prueba finalizada correctamente.
+[2025-09-16 15:54:40] INFO  EDESUR___PROYECTO.Program - Core Edesur - Consola iniciada.
+[2025-09-16 15:55:19] ERROR EDESUR___PROYECTO.Program - Error creando usuario (SQL)
+System.Data.SqlClient.SqlException (0x80131904): Could not find stored procedure 'dbo.sp_Usuarios_Create'.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at EDESUR___PROYECTO.Program.CrearUsuario_SP() in C:\Users\lucas\OneDrive\Documents\IDS3\EDESUR - PROYECTO\Program.cs:line 115
+ClientConnectionId:aac59b83-e60a-42e3-9580-a8778b172182
+Error Number:2812,State:62,Class:16
+[2025-09-16 16:19:43] INFO  EDESUR___PROYECTO.Program - Core Edesur - Consola iniciada.
+[2025-09-16 16:20:41] INFO  EDESUR___PROYECTO.Program - Usuario creado ID=1, Doc=40209048590
+[2025-09-16 16:23:01] INFO  EDESUR___PROYECTO.Program - Core Edesur - Consola iniciada.
+[2025-09-16 16:24:34] INFO  EDESUR___PROYECTO.Program - Reclamación abierta ID=1 U=1 Tipo=FACTURACION
+[2025-09-16 16:27:05] INFO  EDESUR___PROYECTO.Program - Core Edesur - Consola iniciada.
+[2025-09-16 17:27:10] INFO  EDESUR___PROYECTO.Program - Core Edesur - Consola iniciada.
+[2025-09-16 17:28:27] INFO  EDESUR___PROYECTO.Program - Usuario creado ID=1, CEDULA-40209048590
+[2025-09-16 17:29:41] INFO  EDESUR___PROYECTO.Program - Consumo registrado ID=1 U=1 P=202509
+[2025-09-16 17:30:37] INFO  EDESUR___PROYECTO.Program - Factura generada ID=1 U=1 P=202509 N=F0001
+[2025-09-16 17:31:01] INFO  EDESUR___PROYECTO.Program - Pago registrado ID=1 F=1 Monto=500
+[2025-09-18 17:59:09] INFO  EDESUR___PROYECTO.Program - Core Edesur - Consola iniciada.
+[2025-09-18 17:59:58] INFO  EDESUR___PROYECTO.Program - Usuario creado ID=1, CEDULA-40209048590
+[2025-09-18 18:06:07] INFO  EDESUR___PROYECTO.Program - Core Edesur - Consola iniciada.
+[2025-09-18 18:06:57] INFO  EDESUR___PROYECTO.Program - Usuario creado ID=2, Cedula-4020099090
+[2025-09-18 18:10:37] INFO  EDESUR___PROYECTO.Program - Core Edesur - Consola iniciada.

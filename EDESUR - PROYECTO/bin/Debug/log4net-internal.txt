@@ -1,0 +1,123 @@
+log4net: log4net assembly [log4net, Version=3.2.0.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a]. Loaded from [C:\Users\lucas\OneDrive\Documents\IDS3\EDESUR - PROYECTO\bin\Debug\log4net.dll]. (.NET Runtime [4.0.30319.42000] on Microsoft Windows NT 6.2.9200.0)
+log4net: defaultRepositoryType [log4net.Repository.Hierarchy.Hierarchy]
+log4net: Creating repository for assembly [EDESUR - PROYECTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]
+log4net: Assembly [EDESUR - PROYECTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] Loaded From [C:\Users\lucas\OneDrive\Documents\IDS3\EDESUR - PROYECTO\bin\Debug\EDESUR - PROYECTO.exe]
+log4net: Assembly [EDESUR - PROYECTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] does not have a RepositoryAttribute specified.
+log4net: Assembly [EDESUR - PROYECTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] using repository [log4net-default-repository] and repository type [log4net.Repository.Hierarchy.Hierarchy]
+log4net: Creating repository [log4net-default-repository] using type [log4net.Repository.Hierarchy.Hierarchy]
+log4net: configuring repository [log4net-default-repository] using file [C:\Users\lucas\OneDrive\Documents\IDS3\EDESUR - PROYECTO\bin\Debug\log4net.config] watching for file updates
+log4net: configuring repository [log4net-default-repository] using file [C:\Users\lucas\OneDrive\Documents\IDS3\EDESUR - PROYECTO\bin\Debug\log4net.config]
+log4net: configuring repository [log4net-default-repository] using stream
+log4net: loading XML configuration
+log4net: Configuring Repository [log4net-default-repository]
+log4net: Configuration update mode [Merge].
+log4net: Logger [root] Level string is [INFO].
+log4net: Logger [root] level set to [name="INFO",value=40000].
+log4net: Loading Appender [Console] type: [log4net.Appender.ConsoleAppender]
+log4net: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [ConversionPattern] to String value [[%date{yyyy-MM-dd HH:mm:ss}] %-5level %logger - %message%newline]
+log4net: Converter [literal] Option [[] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [date] Option [yyyy-MM-dd HH:mm:ss] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [literal] Option [] ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [level] Option [] Format [min=5,max=2147483647,leftAlign=True]
+log4net: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [logger] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [literal] Option [ - ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [Layout] to object [log4net.Layout.PatternLayout]
+log4net: Created Appender [Console]
+log4net: Adding appender named [Console] to logger [root].
+log4net: Loading Appender [DbLog] type: [log4net.Appender.AdoNetAppender]
+log4net: Setting Property [BufferSize] to Int32 value [1]
+log4net: Setting Property [ConnectionType] to String value [System.Data.SqlClient.SqlConnection, System.Data]
+log4net: Setting Property [ConnectionStringName] to String value [EdesurDb]
+log4net: Setting Property [CommandText] to String value [INSERT INTO dbo.tblAppLog       (fecha, usuario_id, nivel, origen, mensaje, excepcion, datos)       VALUES (@fecha, @usuario_id, @nivel, @origen, @mensaje, @excepcion, @datos)]
+log4net: Setting Property [ParameterName] to String value [@fecha]
+log4net: Setting Property [DbType] to DbType value [DateTime2]
+log4net: Setting Property [Layout] to object [log4net.Layout.RawUtcTimeStampLayout]
+log4net: Setting Collection Property [AddParameter] to object [log4net.Appender.AdoNetAppenderParameter]
+log4net: Setting Property [ParameterName] to String value [@usuario_id]
+log4net: Setting Property [DbType] to DbType value [Int32]
+log4net: Setting Property [Key] to String value [UsuarioId]
+log4net: Setting Property [Layout] to object [log4net.Layout.RawPropertyLayout]
+log4net: Setting Collection Property [AddParameter] to object [log4net.Appender.AdoNetAppenderParameter]
+log4net: Setting Property [ParameterName] to String value [@nivel]
+log4net: Setting Property [DbType] to DbType value [String]
+log4net: Setting Property [Size] to Int32 value [10]
+log4net: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [ConversionPattern] to String value [%level]
+log4net: Converter [level] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [Layout] to object [log4net.Layout.Layout2RawLayoutAdapter]
+log4net: Setting Collection Property [AddParameter] to object [log4net.Appender.AdoNetAppenderParameter]
+log4net: Setting Property [ParameterName] to String value [@origen]
+log4net: Setting Property [DbType] to DbType value [String]
+log4net: Setting Property [Size] to Int32 value [50]
+log4net: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [ConversionPattern] to String value [%logger]
+log4net: Converter [logger] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [Layout] to object [log4net.Layout.Layout2RawLayoutAdapter]
+log4net: Setting Collection Property [AddParameter] to object [log4net.Appender.AdoNetAppenderParameter]
+log4net: Setting Property [ParameterName] to String value [@mensaje]
+log4net: Setting Property [DbType] to DbType value [String]
+log4net: Setting Property [Size] to Int32 value [500]
+log4net: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [ConversionPattern] to String value [%message]
+log4net: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [Layout] to object [log4net.Layout.Layout2RawLayoutAdapter]
+log4net: Setting Collection Property [AddParameter] to object [log4net.Appender.AdoNetAppenderParameter]
+log4net: Setting Property [ParameterName] to String value [@excepcion]
+log4net: Setting Property [DbType] to DbType value [String]
+log4net: Setting Property [Layout] to object [log4net.Layout.Layout2RawLayoutAdapter]
+log4net: Setting Collection Property [AddParameter] to object [log4net.Appender.AdoNetAppenderParameter]
+log4net: Setting Property [ParameterName] to String value [@datos]
+log4net: Setting Property [DbType] to DbType value [String]
+log4net: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [ConversionPattern] to String value [%property{Datos}]
+log4net: Converter [property] Option [Datos] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: Setting Property [Layout] to object [log4net.Layout.Layout2RawLayoutAdapter]
+log4net: Setting Collection Property [AddParameter] to object [log4net.Appender.AdoNetAppenderParameter]
+log4net:ERROR [AdoNetAppender] ErrorCode: GenericFailure. Failed to load connection type [System.Data.SqlClient.SqlConnection, System.Data]
+System.IO.FileNotFoundException: Could not load file or assembly 'System.Data' or one of its dependencies. The system cannot find the file specified.
+File name: 'System.Data'
+   at System.RuntimeTypeHandle.GetTypeByName(String name, Boolean throwOnError, Boolean ignoreCase, Boolean reflectionOnly, StackCrawlMarkHandle stackMark, IntPtr pPrivHostBinder, Boolean loadTypeFromPartialName, ObjectHandleOnStack type)
+   at System.RuntimeTypeHandle.GetTypeByName(String name, Boolean throwOnError, Boolean ignoreCase, Boolean reflectionOnly, StackCrawlMark& stackMark, IntPtr pPrivHostBinder, Boolean loadTypeFromPartialName)
+   at System.RuntimeType.GetType(String typeName, Boolean throwOnError, Boolean ignoreCase, Boolean reflectionOnly, StackCrawlMark& stackMark)
+   at System.Type.GetType(String typeName, Boolean throwOnError, Boolean ignoreCase)
+   at log4net.Util.SystemInfo.GetTypeFromString(Assembly relativeAssembly, String typeName, Boolean throwOnError, Boolean ignoreCase) in /home/alle/git/apache/logging-log4net/src/log4net/Util/SystemInfo.cs:line 551
+   at log4net.Util.SystemInfo.GetTypeFromString(String typeName, Boolean throwOnError, Boolean ignoreCase) in /home/alle/git/apache/logging-log4net/src/log4net/Util/SystemInfo.cs:line 473
+   at log4net.Appender.AdoNetAppender.ResolveConnectionType() in /home/alle/git/apache/logging-log4net/src/log4net/Appender/AdoNetAppender.cs:line 648
+
+=== Pre-bind state information ===
+LOG: DisplayName = System.Data
+ (Partial)
+WRN: Partial binding information was supplied for an assembly:
+WRN: Assembly Name: System.Data | Domain ID: 1
+WRN: A partial bind occurs when only part of the assembly display name is provided.
+WRN: This might result in the binder loading an incorrect assembly.
+WRN: It is recommended to provide a fully specified textual identity for the assembly,
+WRN: that consists of the simple name, version, culture, and public key token.
+WRN: See whitepaper http://go.microsoft.com/fwlink/?LinkId=109270 for more information and common solutions to this issue.
+LOG: Appbase = file:///C:/Users/lucas/OneDrive/Documents/IDS3/EDESUR - PROYECTO/bin/Debug/
+LOG: Initial PrivatePath = NULL
+Calling assembly : log4net, Version=3.2.0.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a.
+===
+LOG: This bind starts in default load context.
+LOG: Using application configuration file: C:\Users\lucas\OneDrive\Documents\IDS3\EDESUR - PROYECTO\bin\Debug\EDESUR - PROYECTO.exe.Config
+LOG: Using host configuration file: 
+LOG: Using machine configuration file from C:\Windows\Microsoft.NET\Framework\v4.0.30319\config\machine.config.
+LOG: Policy not being applied to reference at this time (private, custom, partial, or location-based assembly bind).
+LOG: Attempting download of new URL file:///C:/Users/lucas/OneDrive/Documents/IDS3/EDESUR - PROYECTO/bin/Debug/System.Data.DLL.
+LOG: Attempting download of new URL file:///C:/Users/lucas/OneDrive/Documents/IDS3/EDESUR - PROYECTO/bin/Debug/System.Data/System.Data.DLL.
+LOG: Attempting download of new URL file:///C:/Users/lucas/OneDrive/Documents/IDS3/EDESUR - PROYECTO/bin/Debug/System.Data.EXE.
+LOG: Attempting download of new URL file:///C:/Users/lucas/OneDrive/Documents/IDS3/EDESUR - PROYECTO/bin/Debug/System.Data/System.Data.EXE.
+
+log4net: Created Appender [DbLog]
+log4net: Adding appender named [DbLog] to logger [root].
+log4net: Hierarchy Threshold []
+log4net: Shutdown called on Hierarchy [log4net-default-repository]

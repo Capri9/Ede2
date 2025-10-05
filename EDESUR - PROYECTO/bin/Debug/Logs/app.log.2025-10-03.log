@@ -1,0 +1,10 @@
+[2025-10-03 18:35:20] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: admin (ADMIN)
+[2025-10-03 19:24:16] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: admin (ADMIN)
+[2025-10-03 19:24:30] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: usuario (USUARIO)
+[2025-10-03 19:25:32] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: admin (ADMIN)
+[2025-10-03 19:34:18] WARN  EDESUR___PROYECTO.Services.AuthService - Login fallido para 'admin'.
+[2025-10-03 19:34:46] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: admin (ADMIN)
+[2025-10-03 19:35:43] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: usuario (USUARIO)
+[2025-10-03 19:36:48] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: admin (ADMIN)
+[2025-10-03 21:22:05] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: admin (ADMIN)
+[2025-10-03 21:22:22] INFO  EDESUR___PROYECTO.Services.AuthService - Login OK: usuario (USUARIO)
